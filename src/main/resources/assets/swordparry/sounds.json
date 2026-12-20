@@ -1,0 +1,6 @@
+{
+  "parry_clash": {
+    "sounds": [ "swordparry:parry_clash1", "swordparry:parry_clash2" ],
+    "subtitle": "subtitles.swordparry.parry_clash"
+  }
+}

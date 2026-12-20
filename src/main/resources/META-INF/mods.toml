@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="swordparry"
+version="1.0.0"
+displayName="Advanced Sword Parry"
+description='''
+Sistema de combate con espadas: bloqueo normal y Parry perfecto con particulas, sonido y efectos propios.
+'''
+
+[[dependencies.swordparry]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.swordparry]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
